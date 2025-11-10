@@ -1,7 +1,7 @@
 const About = () => {
   return (
     <div>
-      <b>Anthony - IT Lecturer</b>
+      <b>Anthony - UTAS IT Lecturer</b>
     </div>
   );
 };
